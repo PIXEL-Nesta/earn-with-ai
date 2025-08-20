@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://example.com/</loc><lastmod>2025-08-20</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://example.com/post.html</loc><lastmod>2025-08-20</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://example.com/post.html?slug=ai-tools-2025</loc><lastmod>2025-08-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=chatgpt-earning-ways</loc><lastmod>2025-08-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=ai-logo-makers</loc><lastmod>2025-08-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=freelancing-ai</loc><lastmod>2025-08-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=ai-blogging-30min</loc><lastmod>2025-08-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=online-earning-2025</loc><lastmod>2025-08-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=ai-prompts-pack</loc><lastmod>2025-08-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=seo-for-beginners</loc><lastmod>2025-08-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=affiliate-blueprint</loc><lastmod>2025-08-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/post.html?slug=content-repurposing</loc><lastmod>2025-08-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
